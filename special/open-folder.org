@@ -1,0 +1,8 @@
+documents                                         ~/Documents/
+downloads                                         ~/Downloads/
+pictures                                          ~/Pictures/
+music                                             ~/Music/
+emacs                                             ~/.doom.d/
+home                                              ~/
+neovim                                            ~/.config/nvim
+tmux                                              ~/.config/tmux
